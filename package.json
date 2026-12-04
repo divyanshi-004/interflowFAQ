@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
@@ -14,7 +15,7 @@
     "jsonwebtoken": "^9.0.0",
     "lucide-react": "^1.21.0",
     "mongodb": "^5.9.2",
-    "next": "16.2.9",
+    "next": "16.4.1",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
